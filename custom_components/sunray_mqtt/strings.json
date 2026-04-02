@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure Ardumower Sunray",
+        "description": "Enter the MQTT topic prefix configured in your robot's config.h (MQTT_TOPIC_PREFIX). The default is `robot1`.",
+        "data": {
+          "topic_prefix": "MQTT Topic Prefix"
+        }
+      }
+    },
+    "error": {
+      "mqtt_not_ready": "The MQTT integration is not yet available. Please set up MQTT first."
+    },
+    "abort": {
+      "already_configured": "A robot with this topic prefix is already configured."
+    }
+  }
+}
